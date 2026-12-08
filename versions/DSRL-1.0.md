@@ -10,49 +10,64 @@ This license governs the software, mod archives, assets, and source code ("the W
 
 ---
 
-## 1. Permissions (GPL-3 Style Freedom)
+## 1. Permissions
 
-Subject to the conditions of this license, anyone is granted a worldwide, royalty-free, non-exclusive license to:
+Subject to strict compliance with all terms of this license (including Sections 2, 3, and 5), anyone is granted a worldwide, royalty-free, non-exclusive license to:
 
 - **Download & Play:** Download and use the Work for personal or multiplayer gameplay.
-- **Servers (Public & Monetized):** Run the Work on any public or private Minecraft server, including commercial or monetized servers that comply with the Minecraft EULA.
-- **Modpacks (Free & Monetized):** Include unmodified public release `.jar` files in Modrinth, CurseForge, or private modpacks, including monetized modpacks, provided attribution and a link to this license are preserved.
+- **Servers (Public & Monetized):** Run unmodified public release builds of the Work on any public or private Minecraft server, including commercial or monetized servers that comply with the Minecraft EULA.
+- **Official Platform Modpacks (Modrinth & CurseForge):** Include the Work in free or platform-monetized modpacks hosted on Modrinth or CurseForge **ONLY** via official platform project references pointing to the Author's official release (no bundling the Work's `.jar` as an untracked custom override file to bypass official platform distribution).
+- **Private & Server Modpacks (Free Only):** Bundle unmodified public release `.jar` files in private or community server modpacks strictly on a **free, non-commercial basis** (no selling access, Patreon paywalls, or monetized bundle sales), with credit to **Dasik (Rifaditya)** and a link to the Author's official listing.
 - **Videos, Streams & Content:** Record, stream, review, and monetize gameplay videos, showcases, or tutorials featuring the Work.
-- **Redistribution of Public Releases:** Redistribute unmodified public release versions of the Work under the exact terms of DSRL v1.0.
-- **Forks, Ports & Derivatives:** Inspect, modify, fork, port (to other mod loaders or Minecraft versions), and distribute modified versions ("Derivatives"), including commercial or monetized Derivatives, provided all Copyleft & Attribution conditions below are met.
+- **Substantial Forks, Ports & Derivatives:** Inspect, modify, fork, port (to unsupported Minecraft versions or mod loaders), and distribute modified versions ("Derivatives"), including commercial Derivatives, **ONLY** if the Derivative contains substantial, non-trivial functional modifications or a genuine technical port **AND** satisfies every condition in Sections 2 and 3.
 
 ---
 
-## 2. Copyleft & Attribution Conditions
+## 2. Prohibitions (No Re-uploads, Clones, or Impersonation)
 
-If you modify, fork, port, or redistribute the Work or any Derivative:
+- **No Unauthorized Re-uploads or Mirrors:** You **MUST NOT** re-upload, mirror, re-host, or redistribute unmodified builds of the Work (whether free or monetized via ads, paywalls, or third-party download portals). Official binaries of the Work may only be obtained from the Author's official Modrinth, CurseForge, Ko-fi, or official GitHub Releases pages.
+- **No Zero-Change or Trivial Clones:** Cosmetic rebrands, mod-ID or package renames, icon swaps, comment edits, or trivial configuration tweaks do **NOT** qualify as a valid Derivative and are strictly forbidden.
+- **Distinct Identity Required & No Impersonation:** Any valid Derivative must use a clearly distinct project name, mod ID, and icon, and **MUST NOT** use `VO:`, `IG:`, `DG:`, `Dasik`, or similar branding in a way that implies official authorship or endorsement by **Dasik (Rifaditya)**.
 
-1. **Credit & Notices:** You must prominently credit **Dasik (Rifaditya)** as the original author, preserve this copyright notice, and include a copy of or link to **DSRL v1.0** (`https://rifaditya.github.io/DSRL/` or `https://dasik-mc-studio.pages.dev/license`).
-2. **State Changes:** You must clearly document and mark any significant modifications made to the original Work.
+---
+
+## 3. Copyleft, Bundling & Attribution Conditions (for Derivatives)
+
+If you create, publish, or distribute a valid Derivative:
+
+1. **Credit & Notices:** You must prominently credit **Dasik (Rifaditya)** as the original author, preserve this copyright notice, and include a copy of or link to **DSRL v1.0** (`https://rifaditya.github.io/DSRL/`).
+2. **State Changes:** You must clearly document and mark all substantial modifications made to the original Work.
 3. **Share-Alike (Copyleft):** Any Derivative or combined work based on this Work must be licensed and distributed in full under **DSRL v1.0**. You may not relicense the Work or Derivatives under closed-source or incompatible terms.
-4. **Derivative Source Availability:** If you distribute a Derivative binary or `.jar`, you must make the corresponding complete source code for your Derivative available under DSRL v1.0.
+4. **Derivative Source Availability (7-Day Rule):** The Section 4 listing-link exception applies to the **Author ONLY**. Any party distributing a Derivative binary or `.jar` must either provide a direct public source code link alongside every distribution post **OR** fulfill any valid source code request in full within **seven (7) calendar days**.
+5. **No Additional Restrictions:** You may not apply DRM, closed-source wrappers, anti-decompilation obfuscation, or extra legal terms to any Derivative that restrict rights granted under DSRL v1.0.
+6. **Shading & Jar-in-Jar Bundling:** Shading, embedding, copying classes/assets from, or Jar-in-Jar bundling (e.g., Fabric Loom `include`) the Work inside another mod creates a combined work subject to all DSRL v1.0 copyleft conditions. Declaring the Work solely as an external runtime dependency in `fabric.mod.json` or `mods.toml` does **NOT** trigger copyleft on your independent mod.
 
 ---
 
-## 3. Source Code Availability (Source-on-Request)
+## 4. Author Source Code Availability (Source-on-Request — Author-Only Exception)
 
-- **Public Source Exists, Listing Link Not Mandatory:** The source code for Works under DSRL v1.0 is maintained publicly on GitHub, **however**, the Author is not required to post or maintain a direct public source repository link on every mod listing, storefront page, or release post.
-- **Direct Request Channels:** Anyone who wants the source repository link for a Work under DSRL v1.0 may request it directly from the Author via:
+- **Maintained by Author, Provided on Direct Request:** The source code for Works under DSRL v1.0 is maintained by the Author and provided directly upon valid request. The Author is not required to host every repository publicly in advance or post a direct source link on every storefront listing or release post.
+- **Direct Request Channels:** Anyone wishing to inspect the source code for a Work under DSRL v1.0 may request it directly from the Author via:
   - **Discord:** [https://discord.gg/EV99bgAFqb](https://discord.gg/EV99bgAFqb)
   - **Email:** [dasikigaijinn.dev@gmail.com](mailto:dasikigaijinn.dev@gmail.com)
-- **Reasonable Delivery:** Valid direct requests for the source code link will be fulfilled by the Author within a reasonable timeframe.
+- **Reasonable Delivery:** Valid direct requests for source access will be fulfilled by the Author within a reasonable timeframe.
 
 ---
 
-## 4. Early-Access & Supporter Builds (No Precompiled JAR Sharing)
+## 5. Early-Access & Supporter Builds
 
-- **Strict Prohibition on Early-Access JAR Sharing:** Precompiled early-access, beta, or supporter-exclusive `.jar` files (such as Ko-fi early-access builds) **must NOT be shared, leaked, mirrored, or redistributed** anywhere by recipients or third parties.
-- **Compile-Your-Own Rule:** Early-access builds represent convenience precompiled packages for supporters. Anyone who wishes to obtain an early-access build without supporter access must obtain the source code via the Source-on-Request channels in Section 3 and **compile their own `.jar` from the source code**.
-- Unauthorized redistribution or leaking of precompiled early-access `.jar` files terminates your rights under this license immediately.
+- **No Precompiled Early-Access JAR Sharing:** Precompiled early-access, beta, or supporter-exclusive `.jar` files (such as Ko-fi early-access builds) **MUST NOT** be shared, leaked, mirrored, or redistributed anywhere by recipients or third parties.
+- **Personal-Use-Only Self-Compilation:** Anyone who obtains source code for an early-access or pre-release version via Section 4 may compile a `.jar` **STRICTLY for personal, non-redistributable gameplay or inspection use**. You **MUST NOT** distribute self-compiled early-access `.jar` files or publish early-access forks/Derivatives before the Author publicly releases that version.
 
 ---
 
-## 5. Warranty Disclaimer & Limitation of Liability
+## 6. Automatic Termination
+
+Breaching **any** term or prohibition of DSRL v1.0 immediately and automatically terminates all rights and permissions granted to you under this license. You must immediately cease all use, hosting, and distribution of the Work and any non-compliant Derivatives. Reinstatement requires explicit written permission from the Author after full remediation and verified removal of all infringing material.
+
+---
+
+## 7. Warranty Disclaimer & Limitation of Liability
 
 THE WORK IS PROVIDED **"AS IS"**, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
 
