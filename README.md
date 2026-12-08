@@ -16,7 +16,7 @@ Canonical license repository for mods and software authored by **Dasik (Rifadity
 | **Re-uploads & Clones** | **Banned** — no unmodified mirrors, ad-link re-hosts, zero-change clones, or `VO:`/`IG:`/`DG:`/`Dasik` impersonation |
 | **Substantial Forks & Ports** | Allowed under **DSRL v1.0** with distinct identity, credit, no DRM/obfuscation, and 7-day source availability |
 | **Author Source Access** | Source is maintained by the Author and provided on direct request (Author-only storefront listing exception) |
-| **Early-Access Builds** | **No sharing precompiled `.jar`s** — self-compiling from early-access source is **personal-use-only** until public release |
+| **Early-Access Builds** | Private sharing with friends is fine; **no public leaks, mirrors, or public redistribution** (precompiled or self-compiled) before public release |
 | **Enforcement** | Automatic license termination on any breach |
 
 ## Request Source Code

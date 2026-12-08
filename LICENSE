@@ -99,16 +99,18 @@ If you create, publish, or distribute a valid Derivative:
 
 5. EARLY-ACCESS & SUPPORTER BUILDS
 
-- No Precompiled Early-Access JAR Sharing: Precompiled early-access, beta,
-  or supporter-exclusive .jar files (such as Ko-fi early-access builds)
-  MUST NOT be shared, leaked, mirrored, or redistributed anywhere by
-  recipients or third parties.
-- Personal-Use-Only Self-Compilation: Anyone who obtains source code for
-  an early-access or pre-release version via Section 4 may compile a .jar
-  STRICTLY for personal, non-redistributable gameplay or inspection use.
-  You MUST NOT distribute self-compiled early-access .jar files or publish
-  early-access forks/Derivatives before the Author publicly releases that
-  version.
+- No Public Sharing or Leaking of Precompiled Early-Access JARs:
+  Precompiled early-access, beta, or supporter-exclusive .jar files (such
+  as Ko-fi early-access builds) may be shared privately with close friends
+  or used on a private friend-group server for playing together, but MUST NOT
+  be publicly shared, leaked, mirrored, re-uploaded, or mass-distributed
+  anywhere (including public Discord servers, websites, forums, or
+  third-party download portals).
+- Self-Compilation Rule (Private Use Only): Anyone who obtains source code
+  for an early-access or pre-release version via Section 4 may compile a
+  .jar for personal use or private play with friends, but MUST NOT publicly
+  distribute self-compiled early-access .jar files or publish early-access
+  forks/Derivatives before the Author publicly releases that version.
 
 6. AUTOMATIC TERMINATION
 
