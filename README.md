@@ -11,8 +11,8 @@ Canonical license repository for mods and software authored by **Dasik (Rifadity
 
 | Topic | DSRL v1.0 Term |
 | :--- | :--- |
-| **Play, Servers & Videos** | Allowed (including EULA-compliant monetized servers & monetizable content) |
-| **Modpacks** | Modrinth/CurseForge modpacks via official project references; private packs must be free/non-commercial |
+| **Play, Servers & Videos** | Allowed (including EULA-compliant monetized and paywalled/subscriber-only servers & monetizable content) |
+| **Modpacks** | Modrinth/CurseForge via official project references; private &amp; server connection packs (including for paywalled server members) allowed with credit, never resell/paywall the mod itself |
 | **Re-uploads & Clones** | **Banned** — no unmodified mirrors, ad-link re-hosts, zero-change clones, or `VO:`/`IG:`/`DG:`/`Dasik` impersonation |
 | **Substantial Forks & Ports** | Allowed under **DSRL v1.0** with distinct identity, credit, no DRM/obfuscation, and 7-day source availability |
 | **Author Source Access** | Source is maintained by the Author and provided on direct request (Author-only storefront listing exception) |
