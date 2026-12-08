@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dasik Source-on-Request License (DSRL v1.0)</title>
+  <style>
+    :root {
+      --bg: #111316;
+      --surface: #1b1e23;
+      --border: #2c313a;
+      --text: #e6e9ef;
+      --muted: #9aa4b2;
+      --accent: #4ade80;
+      --link: #7dd3fc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2.5rem 1rem 4rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.25rem 2.5rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(74, 222, 128, 0.12);
+      border: 1px solid rgba(74, 222, 128, 0.35);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 1.25rem;
+    }
+    ul, ol { padding-left: 1.4rem; }
+    li { margin: 0.55rem 0; }
+    a { color: var(--link); }
+    code {
+      background: #232830;
+      padding: 0.12rem 0.38rem;
+      border-radius: 5px;
+      font-size: 0.92em;
+    }
+    .disclaimer {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      main { padding: 1.5rem 1.25rem; }
+      h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">DSRL v1.0 &bull; Share-Alike Copyleft</div>
+    <h1>Dasik Source-on-Request License (DSRL v1.0)</h1>
+    <div class="meta">
+      Copyright &copy; 2026 Dasik (Rifaditya)<br>
+      Canonical URL: <a href="https://rifaditya.github.io/DSRL/">https://rifaditya.github.io/DSRL/</a> &bull;
+      Mirror: <a href="https://dasik-mc-studio.pages.dev/license">https://dasik-mc-studio.pages.dev/license</a>
+    </div>
+
+    <p>
+      This license governs the software, mod archives, assets, and source code (&ldquo;the Work&rdquo;)
+      published by <strong>Dasik (Rifaditya)</strong> (&ldquo;the Author&rdquo;) under the
+      <strong>Dasik Source-on-Request License v1.0 (DSRL v1.0)</strong>.
+    </p>
+
+    <h2>1. Permissions</h2>
+    <p>Subject to strict compliance with all terms of this license (including Sections 2, 3, and 5), anyone is granted a worldwide, royalty-free, non-exclusive license to:</p>
+    <ul>
+      <li><strong>Download &amp; Play:</strong> Download and use the Work for personal or multiplayer gameplay.</li>
+      <li><strong>Servers (Public, Private &amp; Paywalled/Monetized):</strong> Run unmodified public release builds of the Work on any public, private, subscriber-only, or monetized Minecraft server (including paywalled Patreon/Twitch SMPs) that complies with the Minecraft EULA.</li>
+      <li><strong>Official Platform Modpacks (Modrinth &amp; CurseForge):</strong> Include the Work in free or platform-monetized modpacks hosted on Modrinth or CurseForge <strong>ONLY</strong> via official platform project references pointing to the Author&rsquo;s official release (no bundling the Work&rsquo;s <code>.jar</code> as an untracked custom override file to bypass official platform distribution).</li>
+      <li><strong>Private &amp; Server Modpacks:</strong> Bundle unmodified public release <code>.jar</code> files in private or server-connection modpacks (including packs provided to members of a paywalled or subscriber-only server so they can join the server), provided you credit <strong>Dasik (Rifaditya)</strong>, link to the Author&rsquo;s official listing, and do <strong>not</strong> redistribute, resell, or paywall the Work itself as a standalone download or standalone paid bundle.</li>
+      <li><strong>Videos, Streams &amp; Content:</strong> Record, stream, review, and monetize gameplay videos, showcases, or tutorials featuring the Work.</li>
+      <li><strong>Substantial Forks, Ports &amp; Derivatives:</strong> Inspect, modify, fork, port (to unsupported Minecraft versions or mod loaders), and distribute modified versions (&ldquo;Derivatives&rdquo;), including commercial Derivatives, <strong>ONLY</strong> if the Derivative contains substantial, non-trivial functional modifications or a genuine technical port <strong>AND</strong> satisfies every condition in Sections 2 and 3.</li>
+    </ul>
+
+    <h2>2. Prohibitions (No Re-uploads, Clones, or Impersonation)</h2>
+    <ul>
+      <li><strong>No Unauthorized Re-uploads or Mirrors:</strong> You <strong>MUST NOT</strong> re-upload, mirror, re-host, or redistribute unmodified builds of the Work (whether free or monetized via ads, paywalls, or third-party download portals). Official binaries of the Work may only be obtained from the Author&rsquo;s official Modrinth, CurseForge, Ko-fi, or official GitHub Releases pages.</li>
+      <li><strong>No Zero-Change or Trivial Clones:</strong> Cosmetic rebrands, mod-ID or package renames, icon swaps, comment edits, or trivial configuration tweaks do <strong>NOT</strong> qualify as a valid Derivative and are strictly forbidden.</li>
+      <li><strong>Distinct Identity Required &amp; No Impersonation:</strong> Any valid Derivative must use a clearly distinct project name, mod ID, and icon, and <strong>MUST NOT</strong> use <code>VO:</code>, <code>IG:</code>, <code>DG:</code>, <code>Dasik</code>, or similar branding in a way that implies official authorship or endorsement by <strong>Dasik (Rifaditya)</strong>.</li>
+    </ul>
+
+    <h2>3. Copyleft, Bundling &amp; Attribution Conditions (for Derivatives)</h2>
+    <p>If you create, publish, or distribute a valid Derivative:</p>
+    <ol>
+      <li><strong>Credit &amp; Notices:</strong> You must prominently credit <strong>Dasik (Rifaditya)</strong> as the original author, preserve this copyright notice, and include a copy of or link to <strong>DSRL v1.0</strong> (<a href="https://rifaditya.github.io/DSRL/">https://rifaditya.github.io/DSRL/</a>).</li>
+      <li><strong>State Changes:</strong> You must clearly document and mark all substantial modifications made to the original Work.</li>
+      <li><strong>Share-Alike (Copyleft):</strong> Any Derivative or combined work based on this Work must be licensed and distributed in full under <strong>DSRL v1.0</strong>. You may not relicense the Work or Derivatives under closed-source or incompatible terms.</li>
+      <li><strong>Derivative Source Availability (7-Day Rule):</strong> The Section 4 listing-link exception applies to the <strong>Author ONLY</strong>. Any party distributing a Derivative binary or <code>.jar</code> must either provide a direct public source code link alongside every distribution post <strong>OR</strong> fulfill any valid source code request in full within <strong>seven (7) calendar days</strong>.</li>
+      <li><strong>No Additional Restrictions:</strong> You may not apply DRM, closed-source wrappers, anti-decompilation obfuscation, or extra legal terms to any Derivative that restrict rights granted under DSRL v1.0.</li>
+      <li><strong>Shading &amp; Jar-in-Jar Bundling:</strong> Shading, embedding, copying classes/assets from, or Jar-in-Jar bundling (e.g., Fabric Loom <code>include</code>) the Work inside another mod creates a combined work subject to all DSRL v1.0 copyleft conditions. Declaring the Work solely as an external runtime dependency in <code>fabric.mod.json</code> or <code>mods.toml</code> does <strong>NOT</strong> trigger copyleft on your independent mod.</li>
+    </ol>
+
+    <h2>4. Author Source Code Availability (Source-on-Request &mdash; Author-Only Exception)</h2>
+    <ul>
+      <li><strong>Maintained by Author, Provided on Direct Request:</strong> The source code for Works under DSRL v1.0 is maintained by the Author and provided directly upon valid request. The Author is not required to host every repository publicly in advance or post a direct source link on every storefront listing or release post.</li>
+      <li><strong>Direct Request Channels:</strong> Anyone wishing to inspect the source code for a Work under DSRL v1.0 may request it directly from the Author via:
+        <ul>
+          <li><strong>Discord:</strong> <a href="https://discord.gg/EV99bgAFqb">https://discord.gg/EV99bgAFqb</a></li>
+          <li><strong>Email:</strong> <a href="mailto:dasikigaijinn.dev@gmail.com">dasikigaijinn.dev@gmail.com</a></li>
+        </ul>
+      </li>
+      <li><strong>Reasonable Delivery:</strong> Valid direct requests for source access will be fulfilled by the Author within a reasonable timeframe.</li>
+    </ul>
+
+    <h2>5. Early-Access &amp; Supporter Builds</h2>
+    <ul>
+      <li><strong>No Public Sharing or Leaking of Precompiled Early-Access JARs:</strong> Precompiled early-access, beta, or supporter-exclusive <code>.jar</code> files (such as Ko-fi early-access builds) may be shared privately with close friends or used on a private friend-group server for playing together, <strong>but MUST NOT be publicly shared, leaked, mirrored, re-uploaded, or mass-distributed</strong> anywhere (including public Discord servers, websites, forums, or third-party download portals).</li>
+      <li><strong>Self-Compilation Rule (Private Use Only):</strong> Anyone who obtains source code for an early-access or pre-release version via Section 4 may compile a <code>.jar</code> for personal use or private play with friends, <strong>but MUST NOT publicly distribute self-compiled early-access <code>.jar</code> files or publish early-access forks/Derivatives</strong> before the Author publicly releases that version.</li>
+    </ul>
+
+    <h2>6. Automatic Termination</h2>
+    <p>
+      Breaching <strong>any</strong> term or prohibition of DSRL v1.0 immediately and automatically terminates
+      all rights and permissions granted to you under this license. You must immediately cease all use,
+      hosting, and distribution of the Work and any non-compliant Derivatives. Reinstatement requires
+      explicit written permission from the Author after full remediation and verified removal of all infringing material.
+    </p>
+
+    <h2>7. Warranty Disclaimer &amp; Limitation of Liability</h2>
+    <p class="disclaimer">
+      THE WORK IS PROVIDED &ldquo;AS IS&rdquo;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+      INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+      AND NONINFRINGEMENT.
+    </p>
+    <p class="disclaimer">
+      IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, WORLD CORRUPTION,
+      DATA LOSS, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+      OUT OF, OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
+    </p>
+  </main>
+</body>
+</html>
